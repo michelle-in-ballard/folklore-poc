@@ -1,0 +1,52 @@
+package.FolkloreScript-DeviceSettings = {
+    interfaces = (1.0_fcli);
+
+    build-system = folklore-build;
+    build-tools = {
+        1.0_fcli = {
+            FolkloreUIReact-Hermes = 0.72.x_vodka;
+            FolkloreCLIBuildTool = 2.0;
+            FolklorePythonBuildTools = 1.0;
+            Vodka = 1.2;
+            VodkaClangArmv7 = 1.2;
+            VodkaClangX86_64 = 1.2;
+            VodkaClangAarch64 = 1.2;
+            VodkaSysrootLibstdcppArmv7 = 1.0;
+            VodkaSysrootLibstdcppX86_64 = 1.0;
+            VodkaSysrootLibstdcppAarch64 = 1.0;
+            VodkaSysrootArtifactsArmv7-tv = 1.0;
+            VodkaSysrootArtifactsX86_64-tv = 1.0;
+            VodkaSysrootArtifactsAarch64-tv = 1.0;
+            DebugSourceReferenceCheck = 1.0;
+        };
+    };
+
+    dependencies = {
+        1.0_fcli = {
+            FolkloreUIReact = 2.x;
+            FolkloreUIReact-CommonBundle = 1.x_vodka;
+            FolkloreDeviceSettingsInterface = 1.0;
+            FolkloreAppFrameworkInterface = 1.0;
+            FolkloreUIReact-TurboModuleAPI = 1.x_vodka_libstdcpp;
+            FolkloreTypedocPlugin = 1.0;
+        };
+    };
+
+    test-dependencies = {
+        1.0_fcli = {
+            FolkloreUIReact = 2.x;
+            FolkloreUIReact-CommonBundle = 1.x_vodka;
+            FolkloreCLIPlatform = 0.3;
+        };
+    };
+
+    runtime-dependencies = {
+        1.0_fcli = {
+        };
+    };
+
+    build-environment = {
+         chroot = basic;
+         network-access = internal;
+    };
+};

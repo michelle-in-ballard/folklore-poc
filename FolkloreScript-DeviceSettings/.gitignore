@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+bundle/
+folklore-build/
+assets/
+package-lock.json
+*.log
+.DS_Store

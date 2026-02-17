@@ -1,0 +1,6 @@
+{
+  "packageName": "FolkloreScript-DeviceSettings",
+  "interfaceName": "1.0_fcli",
+  "componentPath": "/com.amazon.folklore.device.settings",
+  "turboModuleName": "FolkloreDeviceSettingsManager"
+}
